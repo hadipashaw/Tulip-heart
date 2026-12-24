@@ -3,6 +3,8 @@
 A fully self-contained, single-file interactive scene: three blooming tulips, a wilting flower, a bud, leaves, and stems built out of animated GPU point-particles and hair-line filaments, layered over a glowing heart nebula and deep-space ASCII field.
 
 No build step, no dependencies, no external assets — just one `.html` file.
+## 📸 Preview
+![Preview](preview.png)
 
 ## 🔗 Live Preview
 
